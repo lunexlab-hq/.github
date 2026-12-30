@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/PrimeGuardVPN/.github/main/profile/assets/header.svg" width="100%" alt="LunexLab — Custom AI agents, mobile apps, backends, smart systems" />
+<img src="https://raw.githubusercontent.com/lunexlab-hq/.github/main/profile/assets/header.svg" width="100%" alt="LunexLab — Custom AI agents, mobile apps, backends, smart systems" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3200&pause=900&color=1F4E79&center=true&vCenter=true&width=760&lines=Custom+AI+agents+%26+AI+bots;Mobile+apps+for+iOS+and+cross-platform;Backends%2C+payments+%26+Go+services;Robotics%2C+hardware+%26+firmware;Game+development+with+Godot" alt="Custom AI agents and AI bots, mobile apps, backends, payments and Go services, robotics, hardware and firmware, game development with Godot" />
 
