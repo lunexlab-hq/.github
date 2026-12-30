@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="52" height="52" viewBox="0 0 64 64" fill="none" role="img" aria-label="AI / ML">
+<style>
+.line{fill:none;stroke:#bae6fd;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cyan{stroke:#67e8f9}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+.aura{animation:aura 4.8s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes aura{0%,100%{opacity:.55}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+.node{transform-box:fill-box;transform-origin:center;animation:node 3.2s ease-in-out infinite}
+.flow{stroke-dasharray:18 122;animation:flow 3.2s linear infinite}
+@keyframes node{0%,100%{opacity:.4;transform:scale(.75)}50%{opacity:1;transform:scale(1.3)}}
+@keyframes flow{0%{stroke-dashoffset:18;opacity:0}15%{opacity:.9}70%{opacity:.9}100%{stroke-dashoffset:-100;opacity:0}}
+</style>
+<defs>
+<linearGradient id="bg" x1="2" y1="2" x2="62" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#0b1626"/><stop offset=".5" stop-color="#143451"/><stop offset="1" stop-color="#1f4e79"/></linearGradient>
+<linearGradient id="edge" x1="2" y1="2" x2="62" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#67e8f9" stop-opacity=".7"/><stop offset=".5" stop-color="#38bdf8" stop-opacity=".3"/><stop offset="1" stop-color="#7dd3fc" stop-opacity=".65"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#38bdf8" stop-opacity=".24"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+<linearGradient id="sweep" x1="32" y1="32" x2="48" y2="15" gradientUnits="userSpaceOnUse"><stop stop-color="#67e8f9" stop-opacity=".05"/><stop offset="1" stop-color="#67e8f9" stop-opacity=".4"/></linearGradient>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation=".85" result="blur"/><feComponentTransfer in="blur" result="soft"><feFuncA type="linear" slope=".55"/></feComponentTransfer><feMerge><feMergeNode in="soft"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="clip"><rect x="1.5" y="1.5" width="61" height="61" rx="14"/></clipPath>
+</defs>
+<rect x="1.5" y="1.5" width="61" height="61" rx="14" fill="url(#bg)" stroke="url(#edge)" stroke-width="1.2"/>
+<g clip-path="url(#clip)"><circle class="aura" cx="34" cy="30" r="30" fill="url(#halo)"/><path d="M8 16v-5a3 3 0 0 1 3-3h5M56 48v5a3 3 0 0 1-3 3h-5" stroke="#7dd3fc" stroke-opacity=".3" stroke-width="1" stroke-linecap="round"/></g>
+
+<g fill="none" stroke="#7dd3fc" stroke-width="1.2" opacity=".48"><path d="M15 22L31 16"/><path d="M15 22L31 32"/><path d="M15 22L31 48"/><path d="M15 42L31 16"/><path d="M15 42L31 32"/><path d="M15 42L31 48"/><path d="M31 16L48 22"/><path d="M31 16L48 42"/><path d="M31 32L48 22"/><path d="M31 32L48 42"/><path d="M31 48L48 22"/><path d="M31 48L48 42"/></g>
+<g fill="none" stroke="#a5f3fc" stroke-width="1.8" stroke-linecap="round"><path class="flow" pathLength="100" style="animation-delay:-0.00s" d="M15 22L31 32"/><path class="flow" pathLength="100" style="animation-delay:-0.65s" d="M31 32L48 22"/><path class="flow" pathLength="100" style="animation-delay:-1.30s" d="M15 42L31 48"/><path class="flow" pathLength="100" style="animation-delay:-1.95s" d="M31 16L48 22"/><path class="flow" pathLength="100" style="animation-delay:-2.60s" d="M31 48L48 42"/></g>
+<g filter="url(#glow)"><circle cx="15" cy="22" r="3.2" fill="#102b49" stroke="#bae6fd" stroke-width="1.7"/><circle class="node" style="animation-delay:-0.00s" cx="15" cy="22" r="1.5" fill="#a5f3fc"/><circle cx="15" cy="42" r="3.2" fill="#102b49" stroke="#67e8f9" stroke-width="1.7"/><circle class="node" style="animation-delay:-0.45s" cx="15" cy="42" r="1.5" fill="#a5f3fc"/><circle cx="31" cy="16" r="3.2" fill="#102b49" stroke="#bae6fd" stroke-width="1.7"/><circle class="node" style="animation-delay:-0.90s" cx="31" cy="16" r="1.5" fill="#a5f3fc"/><circle cx="31" cy="32" r="3.2" fill="#102b49" stroke="#67e8f9" stroke-width="1.7"/><circle class="node" style="animation-delay:-1.35s" cx="31" cy="32" r="1.5" fill="#a5f3fc"/><circle cx="31" cy="48" r="3.2" fill="#102b49" stroke="#bae6fd" stroke-width="1.7"/><circle class="node" style="animation-delay:-1.80s" cx="31" cy="48" r="1.5" fill="#a5f3fc"/><circle cx="48" cy="22" r="3.2" fill="#102b49" stroke="#67e8f9" stroke-width="1.7"/><circle class="node" style="animation-delay:-2.25s" cx="48" cy="22" r="1.5" fill="#a5f3fc"/><circle cx="48" cy="42" r="3.2" fill="#102b49" stroke="#bae6fd" stroke-width="1.7"/><circle class="node" style="animation-delay:-2.70s" cx="48" cy="42" r="1.5" fill="#a5f3fc"/></g>
+
+</svg>

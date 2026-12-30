@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="52" height="52" viewBox="0 0 64 64" fill="none" role="img" aria-label="Robotics, hardware and firmware">
+<style>
+.line{fill:none;stroke:#bae6fd;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cyan{stroke:#67e8f9}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+.aura{animation:aura 4.8s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes aura{0%,100%{opacity:.55}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+.lower{transform-origin:26px 43px;animation:lower 4.8s ease-in-out infinite}
+.upper{transform-origin:23px 27px;animation:upper 4.8s ease-in-out infinite}
+.hand{transform-origin:43px 19px;animation:hand 4.8s ease-in-out infinite}
+@keyframes lower{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(6deg)}}
+@keyframes upper{0%,100%{transform:rotate(3deg)}50%{transform:rotate(11deg)}}
+@keyframes hand{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(8deg)}}
+</style>
+<defs>
+<linearGradient id="bg" x1="2" y1="2" x2="62" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#0b1626"/><stop offset=".5" stop-color="#143451"/><stop offset="1" stop-color="#1f4e79"/></linearGradient>
+<linearGradient id="edge" x1="2" y1="2" x2="62" y2="62" gradientUnits="userSpaceOnUse"><stop stop-color="#67e8f9" stop-opacity=".7"/><stop offset=".5" stop-color="#38bdf8" stop-opacity=".3"/><stop offset="1" stop-color="#7dd3fc" stop-opacity=".65"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#38bdf8" stop-opacity=".24"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+<linearGradient id="sweep" x1="32" y1="32" x2="48" y2="15" gradientUnits="userSpaceOnUse"><stop stop-color="#67e8f9" stop-opacity=".05"/><stop offset="1" stop-color="#67e8f9" stop-opacity=".4"/></linearGradient>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation=".85" result="blur"/><feComponentTransfer in="blur" result="soft"><feFuncA type="linear" slope=".55"/></feComponentTransfer><feMerge><feMergeNode in="soft"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="clip"><rect x="1.5" y="1.5" width="61" height="61" rx="14"/></clipPath>
+</defs>
+<rect x="1.5" y="1.5" width="61" height="61" rx="14" fill="url(#bg)" stroke="url(#edge)" stroke-width="1.2"/>
+<g clip-path="url(#clip)"><circle class="aura" cx="34" cy="30" r="30" fill="url(#halo)"/><path d="M8 16v-5a3 3 0 0 1 3-3h5M56 48v5a3 3 0 0 1-3 3h-5" stroke="#7dd3fc" stroke-opacity=".3" stroke-width="1" stroke-linecap="round"/></g>
+
+<g class="line" filter="url(#glow)">
+ <path d="M14 51h25M18 46h16l5 5H14l4-5Z" fill="#123653"/>
+ <g class="lower">
+  <path d="M26 43L23 27" fill="none" stroke="#bae6fd" stroke-width="7.2" stroke-linecap="round"/><path d="M26 43L23 27" fill="none" stroke="#153957" stroke-width="3.8" stroke-linecap="round"/>
+  <g class="upper">
+   <path d="M23 27L43 19" fill="none" stroke="#bae6fd" stroke-width="7.2" stroke-linecap="round"/><path d="M23 27L43 19" fill="none" stroke="#153957" stroke-width="3.8" stroke-linecap="round"/>
+   <g class="hand">
+    <path d="M43 19l5 6" stroke-width="2"/>
+    <path d="M43.5 29.5l4.5-5 6.5 2" stroke="#67e8f9"/>
+    <path d="M43.5 29.5l1 4M54.5 26.5l-1.5 4" stroke="#67e8f9"/>
+    <circle cx="43" cy="19" r="3.2" fill="#102b49"/>
+   </g>
+  </g>
+ </g>
+ <circle cx="26" cy="43" r="3.5" fill="#102b49"/>
+ <circle cx="23" cy="27" r="3.5" fill="#102b49" stroke="#67e8f9"/>
+</g>
+<g class="line pulse" stroke-width="1.2">
+ <rect x="44" y="43" width="8" height="8" rx="1"/>
+ <path d="M46 40.5V43m4-2.5V43m-4 8v2.5m4-2.5v2.5M41.5 45H44m-2.5 4H44m8-4h2.5m-2.5 4h2.5"/>
+</g>
+
+</svg>

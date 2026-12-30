@@ -22,41 +22,41 @@ LunexLab is a software development company based in Estonia. We help businesses 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🤖 Custom AI agents &amp; bots</h3>
+      <h3><img src="https://raw.githubusercontent.com/lunexlab-hq/.github/main/profile/assets/icons/ai-agents.svg" width="52" height="52" align="absmiddle" alt="" />&nbsp; Custom AI agents &amp; bots</h3>
       <p>AI assistants and automation for customer support, operations, and monitoring. We define what each agent can do, connect it to your tools, and decide when a person should take over.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>🧠 AI / ML</h3>
+      <h3><img src="https://raw.githubusercontent.com/lunexlab-hq/.github/main/profile/assets/icons/ai-ml.svg" width="52" height="52" align="absmiddle" alt="" />&nbsp; AI / ML</h3>
       <p>AI and machine-learning work behind the agents, bots, and smart systems we build, and AI features added to existing products.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📱 Mobile development</h3>
+      <h3><img src="https://raw.githubusercontent.com/lunexlab-hq/.github/main/profile/assets/icons/mobile.svg" width="52" height="52" align="absmiddle" alt="" />&nbsp; Mobile development</h3>
       <p>Native iOS apps in Swift and cross-platform apps, including .NET MAUI. We take products from interface design through development and app store release.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>⚙️ Backends, payments &amp; integrations</h3>
+      <h3><img src="https://raw.githubusercontent.com/lunexlab-hq/.github/main/profile/assets/icons/backend.svg" width="52" height="52" align="absmiddle" alt="" />&nbsp; Backends, payments &amp; integrations</h3>
       <p>.NET backends, web platforms, admin consoles, and payment system integrations that connect your applications to the rest of your business.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🐹 Go services</h3>
+      <h3><img src="https://raw.githubusercontent.com/lunexlab-hq/.github/main/profile/assets/icons/go.svg" width="52" height="52" align="absmiddle" alt="" />&nbsp; Go services</h3>
       <p>Backend services and APIs written in Go.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>🦾 Robotics &amp; Hardware / Firmware</h3>
+      <h3><img src="https://raw.githubusercontent.com/lunexlab-hq/.github/main/profile/assets/icons/robotics.svg" width="52" height="52" align="absmiddle" alt="" />&nbsp; Robotics &amp; Hardware / Firmware</h3>
       <p>Software for robots and connected devices, including firmware and the apps and backends around them.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎮 Game development with Godot</h3>
+      <h3><img src="https://raw.githubusercontent.com/lunexlab-hq/.github/main/profile/assets/icons/godot.svg" width="52" height="52" align="absmiddle" alt="" />&nbsp; Game development with Godot</h3>
       <p>Games and interactive experiences built with the Godot engine.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>🧭 Consulting &amp; software audits</h3>
+      <h3><img src="https://raw.githubusercontent.com/lunexlab-hq/.github/main/profile/assets/icons/consulting.svg" width="52" height="52" align="absmiddle" alt="" />&nbsp; Consulting &amp; software audits</h3>
       <p>Help scoping new AI projects, adding AI features to existing products, and reviewing architecture and code before your next investment.</p>
     </td>
   </tr>
