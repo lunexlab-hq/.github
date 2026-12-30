@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="356" viewBox="0 0 830 356" fill="none" role="img" aria-labelledby="title desc">
+<title id="title">LunexLab — areas we work with</title>
+<desc id="desc">LunexLab connected to custom AI agents and bots, AI / ML, mobile development, backends and payments, Go services, robotics and hardware / firmware, game development with Godot, and consulting and audits.</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.label{fill:#e6f4ff;font-size:16px;font-weight:500}
+.current{fill:none;stroke-linecap:round;stroke-dasharray:17 83;animation:current 2.8s linear infinite}
+.halo{stroke:var(--c);stroke-width:5;opacity:.9;filter:url(#pulseGlow)}
+.core{stroke:#dcfbff;stroke-width:1.8}
+.border{animation:flicker 5.6s ease-in-out infinite}
+.hub{animation:hub 4s ease-in-out infinite}
+@keyframes current{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes flicker{0%,72%,100%{opacity:1}76%{opacity:.65}80%{opacity:.95}84%{opacity:.72}88%{opacity:1}}
+@keyframes hub{0%,100%{opacity:.65}50%{opacity:1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="830" y2="356" gradientUnits="userSpaceOnUse"><stop stop-color="#0b1626"/><stop offset=".48" stop-color="#10253d"/><stop offset="1" stop-color="#1f4e79"/></linearGradient>
+<linearGradient id="node" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#132e4b"/><stop offset="1" stop-color="#0c1c30"/></linearGradient>
+<radialGradient id="ambient"><stop stop-color="#0ea5e9" stop-opacity=".25"/><stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/></radialGradient>
+<radialGradient id="center" cx=".4" cy=".3" r=".8"><stop stop-color="#1d527b"/><stop offset="1" stop-color="#0b1c31"/></radialGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#7dd3fc" opacity=".14"/></pattern>
+<clipPath id="clip"><rect x="1" y="1" width="828" height="354" rx="18"/></clipPath>
+<filter id="borderGlow" x="-10%" y="-35%" width="120%" height="170%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="pulseGlow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="830" height="356" fill="url(#bg)"/>
+<rect width="830" height="356" fill="url(#grid)"/>
+<ellipse cx="415" cy="178" rx="235" ry="175" fill="url(#ambient)"/>
+<g style="--c:#22d3ee">
+<path d="M349.55 148.00 C313.55 148.00, 315.00 55, 276 55" fill="none" stroke="#22d3ee" stroke-width="7" opacity=".09"/>
+<path d="M349.55 148.00 C313.55 148.00, 315.00 55, 276 55" fill="none" stroke="#22d3ee" stroke-width="1.5" opacity=".48"/>
+<path class="current halo" pathLength="100" d="M349.55 148.00 C313.55 148.00, 315.00 55, 276 55" style="animation-delay:-0.00s"/>
+<path class="current core" pathLength="100" d="M349.55 148.00 C313.55 148.00, 315.00 55, 276 55" style="animation-delay:-0.00s"/>
+<circle cx="276" cy="55" r="3" fill="#0b1626" stroke="#22d3ee" stroke-width="1.5"/>
+</g><g style="--c:#60a5fa">
+<path d="M343.70 168.00 C307.70 168.00, 315.00 137, 276 137" fill="none" stroke="#60a5fa" stroke-width="7" opacity=".09"/>
+<path d="M343.70 168.00 C307.70 168.00, 315.00 137, 276 137" fill="none" stroke="#60a5fa" stroke-width="1.5" opacity=".48"/>
+<path class="current halo" pathLength="100" d="M343.70 168.00 C307.70 168.00, 315.00 137, 276 137" style="animation-delay:-0.43s"/>
+<path class="current core" pathLength="100" d="M343.70 168.00 C307.70 168.00, 315.00 137, 276 137" style="animation-delay:-0.43s"/>
+<circle cx="276" cy="137" r="3" fill="#0b1626" stroke="#60a5fa" stroke-width="1.5"/>
+</g><g style="--c:#22d3ee">
+<path d="M343.70 188.00 C307.70 188.00, 315.00 219, 276 219" fill="none" stroke="#22d3ee" stroke-width="7" opacity=".09"/>
+<path d="M343.70 188.00 C307.70 188.00, 315.00 219, 276 219" fill="none" stroke="#22d3ee" stroke-width="1.5" opacity=".48"/>
+<path class="current halo" pathLength="100" d="M343.70 188.00 C307.70 188.00, 315.00 219, 276 219" style="animation-delay:-0.86s"/>
+<path class="current core" pathLength="100" d="M343.70 188.00 C307.70 188.00, 315.00 219, 276 219" style="animation-delay:-0.86s"/>
+<circle cx="276" cy="219" r="3" fill="#0b1626" stroke="#22d3ee" stroke-width="1.5"/>
+</g><g style="--c:#60a5fa">
+<path d="M349.55 208.00 C313.55 208.00, 315.00 301, 276 301" fill="none" stroke="#60a5fa" stroke-width="7" opacity=".09"/>
+<path d="M349.55 208.00 C313.55 208.00, 315.00 301, 276 301" fill="none" stroke="#60a5fa" stroke-width="1.5" opacity=".48"/>
+<path class="current halo" pathLength="100" d="M349.55 208.00 C313.55 208.00, 315.00 301, 276 301" style="animation-delay:-1.29s"/>
+<path class="current core" pathLength="100" d="M349.55 208.00 C313.55 208.00, 315.00 301, 276 301" style="animation-delay:-1.29s"/>
+<circle cx="276" cy="301" r="3" fill="#0b1626" stroke="#60a5fa" stroke-width="1.5"/>
+</g><g style="--c:#60a5fa">
+<path d="M480.45 148.00 C516.45 148.00, 515.00 55, 554 55" fill="none" stroke="#60a5fa" stroke-width="7" opacity=".09"/>
+<path d="M480.45 148.00 C516.45 148.00, 515.00 55, 554 55" fill="none" stroke="#60a5fa" stroke-width="1.5" opacity=".48"/>
+<path class="current halo" pathLength="100" d="M480.45 148.00 C516.45 148.00, 515.00 55, 554 55" style="animation-delay:-1.72s"/>
+<path class="current core" pathLength="100" d="M480.45 148.00 C516.45 148.00, 515.00 55, 554 55" style="animation-delay:-1.72s"/>
+<circle cx="554" cy="55" r="3" fill="#0b1626" stroke="#60a5fa" stroke-width="1.5"/>
+</g><g style="--c:#22d3ee">
+<path d="M486.30 168.00 C522.30 168.00, 515.00 137, 554 137" fill="none" stroke="#22d3ee" stroke-width="7" opacity=".09"/>
+<path d="M486.30 168.00 C522.30 168.00, 515.00 137, 554 137" fill="none" stroke="#22d3ee" stroke-width="1.5" opacity=".48"/>
+<path class="current halo" pathLength="100" d="M486.30 168.00 C522.30 168.00, 515.00 137, 554 137" style="animation-delay:-2.15s"/>
+<path class="current core" pathLength="100" d="M486.30 168.00 C522.30 168.00, 515.00 137, 554 137" style="animation-delay:-2.15s"/>
+<circle cx="554" cy="137" r="3" fill="#0b1626" stroke="#22d3ee" stroke-width="1.5"/>
+</g><g style="--c:#60a5fa">
+<path d="M486.30 188.00 C522.30 188.00, 515.00 219, 554 219" fill="none" stroke="#60a5fa" stroke-width="7" opacity=".09"/>
+<path d="M486.30 188.00 C522.30 188.00, 515.00 219, 554 219" fill="none" stroke="#60a5fa" stroke-width="1.5" opacity=".48"/>
+<path class="current halo" pathLength="100" d="M486.30 188.00 C522.30 188.00, 515.00 219, 554 219" style="animation-delay:-2.58s"/>
+<path class="current core" pathLength="100" d="M486.30 188.00 C522.30 188.00, 515.00 219, 554 219" style="animation-delay:-2.58s"/>
+<circle cx="554" cy="219" r="3" fill="#0b1626" stroke="#60a5fa" stroke-width="1.5"/>
+</g><g style="--c:#22d3ee">
+<path d="M480.45 208.00 C516.45 208.00, 515.00 301, 554 301" fill="none" stroke="#22d3ee" stroke-width="7" opacity=".09"/>
+<path d="M480.45 208.00 C516.45 208.00, 515.00 301, 554 301" fill="none" stroke="#22d3ee" stroke-width="1.5" opacity=".48"/>
+<path class="current halo" pathLength="100" d="M480.45 208.00 C516.45 208.00, 515.00 301, 554 301" style="animation-delay:-3.01s"/>
+<path class="current core" pathLength="100" d="M480.45 208.00 C516.45 208.00, 515.00 301, 554 301" style="animation-delay:-3.01s"/>
+<circle cx="554" cy="301" r="3" fill="#0b1626" stroke="#22d3ee" stroke-width="1.5"/>
+</g>
+<g>
+<rect x="22" y="28" width="254" height="54" rx="12" fill="url(#node)"/>
+<rect class="border" x="22" y="28" width="254" height="54" rx="12" fill="none" stroke="#22d3ee" stroke-width="1.4" filter="url(#borderGlow)" style="animation-delay:-0.00s"/>
+<text x="149" y="55" text-anchor="middle" dominant-baseline="central" class="label">Custom AI agents &amp; bots</text>
+</g><g>
+<rect x="22" y="110" width="254" height="54" rx="12" fill="url(#node)"/>
+<rect class="border" x="22" y="110" width="254" height="54" rx="12" fill="none" stroke="#60a5fa" stroke-width="1.4" filter="url(#borderGlow)" style="animation-delay:-0.43s"/>
+<text x="149" y="137" text-anchor="middle" dominant-baseline="central" class="label">AI / ML</text>
+</g><g>
+<rect x="22" y="192" width="254" height="54" rx="12" fill="url(#node)"/>
+<rect class="border" x="22" y="192" width="254" height="54" rx="12" fill="none" stroke="#22d3ee" stroke-width="1.4" filter="url(#borderGlow)" style="animation-delay:-0.86s"/>
+<text x="149" y="219" text-anchor="middle" dominant-baseline="central" class="label">Mobile development</text>
+</g><g>
+<rect x="22" y="274" width="254" height="54" rx="12" fill="url(#node)"/>
+<rect class="border" x="22" y="274" width="254" height="54" rx="12" fill="none" stroke="#60a5fa" stroke-width="1.4" filter="url(#borderGlow)" style="animation-delay:-1.29s"/>
+<text x="149" y="301" text-anchor="middle" dominant-baseline="central" class="label">Backends &amp; payments</text>
+</g><g>
+<rect x="554" y="28" width="254" height="54" rx="12" fill="url(#node)"/>
+<rect class="border" x="554" y="28" width="254" height="54" rx="12" fill="none" stroke="#60a5fa" stroke-width="1.4" filter="url(#borderGlow)" style="animation-delay:-1.72s"/>
+<text x="681" y="55" text-anchor="middle" dominant-baseline="central" class="label">Go services</text>
+</g><g>
+<rect x="554" y="110" width="254" height="54" rx="12" fill="url(#node)"/>
+<rect class="border" x="554" y="110" width="254" height="54" rx="12" fill="none" stroke="#22d3ee" stroke-width="1.4" filter="url(#borderGlow)" style="animation-delay:-2.15s"/>
+<text x="681" y="131" text-anchor="middle" class="label">Robotics &amp; Hardware /</text>
+<text x="681" y="150" text-anchor="middle" class="label">Firmware</text>
+</g><g>
+<rect x="554" y="192" width="254" height="54" rx="12" fill="url(#node)"/>
+<rect class="border" x="554" y="192" width="254" height="54" rx="12" fill="none" stroke="#60a5fa" stroke-width="1.4" filter="url(#borderGlow)" style="animation-delay:-2.58s"/>
+<text x="681" y="219" text-anchor="middle" dominant-baseline="central" class="label">Game dev with Godot</text>
+</g><g>
+<rect x="554" y="274" width="254" height="54" rx="12" fill="url(#node)"/>
+<rect class="border" x="554" y="274" width="254" height="54" rx="12" fill="none" stroke="#22d3ee" stroke-width="1.4" filter="url(#borderGlow)" style="animation-delay:-3.01s"/>
+<text x="681" y="301" text-anchor="middle" dominant-baseline="central" class="label">Consulting &amp; audits</text>
+</g>
+<g>
+<circle class="hub" cx="415" cy="178" r="82" stroke="#38bdf8" stroke-opacity=".27" stroke-dasharray="2 6"/>
+<circle cx="415" cy="178" r="72" fill="url(#center)" stroke="#67e8f9" stroke-width="1.8" filter="url(#borderGlow)"/>
+<circle cx="415" cy="178" r="64" stroke="#7dd3fc" stroke-opacity=".25"/>
+<path d="M415 117l4.5 10.5L430 132l-10.5 4.5L415 147l-4.5-10.5L400 132l10.5-4.5L415 117Z" fill="none" stroke="#a5f3fc" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="415" cy="132" r="2.5" fill="#67e8f9"/>
+<text x="415" y="172" text-anchor="middle" fill="#f0f9ff" font-size="24" font-weight="700">LunexLab</text>
+<path d="M381 190h68" stroke="#67e8f9" stroke-opacity=".5" stroke-width="1"/>
+<text x="415" y="213" text-anchor="middle" fill="#a5d8f3" font-size="11" letter-spacing="1">SMART SYSTEMS</text>
+</g>
+</g>
+<rect x="1" y="1" width="828" height="354" rx="18" stroke="#38bdf8" stroke-opacity=".45" stroke-width="1.5"/>
+</svg>

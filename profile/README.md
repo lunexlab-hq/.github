@@ -62,36 +62,9 @@ LunexLab is a software development company based in Estonia. We help businesses 
   </tr>
 </table>
 
-## How we work
-
-```mermaid
-flowchart LR
-    A["🔍 Discover"] --> B["✏️ Design"] --> C["🛠️ Build"] --> D["🚀 Launch"] --> E["🛟 Support"]
-    style A fill:#0b1626,stroke:#0b1626,color:#ffffff
-    style B fill:#12263f,stroke:#12263f,color:#ffffff
-    style C fill:#1f4e79,stroke:#1f4e79,color:#ffffff
-    style D fill:#2f6aa3,stroke:#2f6aa3,color:#ffffff
-    style E fill:#187c70,stroke:#187c70,color:#ffffff
-```
-
 ## Areas we work with
 
-```mermaid
-flowchart TB
-    L(("LunexLab"))
-    L --> AI["Custom AI agents & bots"]
-    L --> ML["AI / ML"]
-    L --> MO["Mobile development"]
-    L --> BE["Backends & payments"]
-    L ~~~ GO["Go services"]
-    L ~~~ RO["Robotics & Hardware / Firmware"]
-    L ~~~ GA["Game dev with Godot"]
-    L ~~~ CO["Consulting & audits"]
-    AI ~~~ GO
-    ML ~~~ RO
-    MO ~~~ GA
-    BE ~~~ CO
-```
+<img src="https://raw.githubusercontent.com/lunexlab-hq/.github/main/profile/assets/areas.svg" width="100%" alt="LunexLab areas: Custom AI agents &amp; bots, AI / ML, Mobile development, Backends &amp; payments, Go services, Robotics &amp; Hardware / Firmware, Game dev with Godot, and Consulting &amp; audits" />
 
 ## Products
 
